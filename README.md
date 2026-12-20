@@ -1,4 +1,10 @@
 # Macify — Firefox Edition
+(cd /root/Macify-firefox
+pnpm run build:firefox)
+
+
+
+
 
 This is a Firefox-compatible fork of [Macify](https://github.com/jason5ng32/Macify), bringing macOS aerial screensaver videos to Firefox's new tab page with full feature parity (minus browser-specific APIs).
 
